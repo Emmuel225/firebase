@@ -79,12 +79,13 @@ export default function HomePage() {
                     priority={index === 0}
                     data-ai-hint={image.imageHint}
                   />
+                  <div className="absolute inset-0 bg-black/50" />
                 </div>
               </CarouselItem>
             ))}
           </CarouselContent>
         </Carousel>
-        <div className="absolute inset-0 bg-black/50" />
+        
         <div className="absolute inset-0 flex items-center justify-center text-center">
             <div className="relative z-10 max-w-4xl mx-auto px-4 text-white">
               <h1 className="text-4xl md:text-6xl font-bold font-headline leading-tight tracking-wide">
@@ -183,7 +184,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="relative py-20 md:py-32 bg-secondary">
+      <section className="relative py-20 md:py-32 bg-secondary backdrop-blur-sm">
          {ctaImage && (
           <Image
             src={ctaImage.imageUrl}
