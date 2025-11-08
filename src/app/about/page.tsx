@@ -1,7 +1,8 @@
+
 import Image from 'next/image';
 import type { Metadata } from 'next';
 import { Heart, Landmark, Trophy } from 'lucide-react';
-import { placeholderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export const metadata: Metadata = {
   title: 'About Us',
@@ -20,7 +21,7 @@ const PageHeader = () => (
 );
 
 const MissionSection = () => {
-  const missionImage = placeholderImages.find(p => p.id === 'about-mission');
+  const missionImage = PlaceHolderImages.find(p => p.id === 'about-mission');
   return (
     <section className="py-16 md:py-24">
       <div className="container mx-auto px-4">
@@ -56,7 +57,7 @@ const MissionSection = () => {
 };
 
 const HistorySection = () => {
-  const historyImage = placeholderImages.find(p => p.id === 'about-history');
+  const historyImage = PlaceHolderImages.find(p => p.id === 'about-history');
   return (
     <section className="py-16 md:py-24 bg-accent/50">
       <div className="container mx-auto px-4">
@@ -130,3 +131,5 @@ export default function AboutPage() {
     </div>
   );
 }
+
+    

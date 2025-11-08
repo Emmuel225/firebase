@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, HeartHandshake, Home as HomeIcon, Users } from "lucide-react";
@@ -5,7 +6,7 @@ import { ArrowRight, HeartHandshake, Home as HomeIcon, Users } from "lucide-reac
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { placeholderImages } from "@/lib/placeholder-images";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { services } from "@/lib/data";
 
 const features = [
@@ -40,8 +41,8 @@ const testimonials = [
 ];
 
 export default function HomePage() {
-  const heroImage = placeholderImages.find(p => p.id === 'hero');
-  const ctaImage = placeholderImages.find(p => p.id === 'cta-background');
+  const heroImage = PlaceHolderImages.find(p => p.id === 'hero');
+  const ctaImage = PlaceHolderImages.find(p => p.id === 'cta-background');
 
   return (
     <div className="flex flex-col">
@@ -95,7 +96,7 @@ export default function HomePage() {
           </p>
           <div className="grid md:grid-cols-3 gap-8 mt-12 text-left">
             {services.map((service) => {
-              const serviceImage = placeholderImages.find(p => p.id === service.imageId);
+              const serviceImage = PlaceHolderImages.find(p => p.id === service.imageId);
               return (
               <Card key={service.slug} className="overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
                 {serviceImage && (
@@ -180,3 +181,5 @@ export default function HomePage() {
     </div>
   );
 }
+
+    

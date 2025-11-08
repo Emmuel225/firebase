@@ -1,9 +1,10 @@
+
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { services } from '@/lib/data';
-import { placeholderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
@@ -40,7 +41,7 @@ export default function ServiceDetailPage({ params }: Props) {
   }
 
   const otherServices = services.filter((s) => s.slug !== params.slug);
-  const serviceImage = placeholderImages.find((p) => p.id === service.imageId);
+  const serviceImage = PlaceHolderImages.find((p) => p.id === service.imageId);
 
   return (
     <div>
@@ -101,3 +102,5 @@ export default function ServiceDetailPage({ params }: Props) {
     </div>
   );
 }
+
+    

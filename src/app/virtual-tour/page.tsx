@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import type { Metadata } from 'next';
 
@@ -10,7 +11,7 @@ import {
 } from "@/components/ui/carousel";
 import { Card, CardContent } from "@/components/ui/card";
 import { virtualTourImages } from "@/lib/data";
-import { placeholderImages } from "@/lib/placeholder-images";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export const metadata: Metadata = {
   title: 'Virtual Tour',
@@ -39,7 +40,7 @@ export default function VirtualTourPage() {
           >
             <CarouselContent>
               {virtualTourImages.map((tourImage, index) => {
-                const imageData = placeholderImages.find(p => p.id === tourImage.id);
+                const imageData = PlaceHolderImages.find(p => p.id === tourImage.id);
                 if (!imageData) return null;
                 return (
                   <CarouselItem key={index}>
@@ -72,3 +73,5 @@ export default function VirtualTourPage() {
     </div>
   );
 }
+
+    

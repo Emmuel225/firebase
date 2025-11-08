@@ -1,10 +1,11 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ArrowRight } from 'lucide-react';
 
 import { services } from '@/lib/data';
-import { placeholderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
@@ -29,7 +30,7 @@ export default function ServicesPage() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service) => {
-              const serviceImage = placeholderImages.find(p => p.id === service.imageId);
+              const serviceImage = PlaceHolderImages.find(p => p.id === service.imageId);
               return (
                 <Card key={service.slug} className="flex flex-col overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
                   {serviceImage && (
@@ -63,3 +64,5 @@ export default function ServicesPage() {
     </div>
   );
 }
+
+    
