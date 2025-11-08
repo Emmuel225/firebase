@@ -6,6 +6,13 @@ import { ArrowRight, HeartHandshake, Home as HomeIcon, Users } from "lucide-reac
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { services } from "@/lib/data";
 
@@ -41,23 +48,32 @@ const testimonials = [
 ];
 
 export default function HomePage() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero');
+  const heroImages = PlaceHolderImages.filter(p => p.id.startsWith('gallery-')).slice(0, 5);
   const ctaImage = PlaceHolderImages.find(p => p.id === 'cta-background');
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center text-center text-white">
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover"
-            priority
-            data-ai-hint={heroImage.imageHint}
-          />
-        )}
+        <Carousel
+          opts={{ loop: true }}
+          className="absolute inset-0 w-full h-full"
+        >
+          <CarouselContent>
+            {heroImages.map((image) => (
+              <CarouselItem key={image.id}>
+                <Image
+                  src={image.imageUrl}
+                  alt={image.description}
+                  fill
+                  className="object-cover"
+                  priority={heroImages.indexOf(image) === 0}
+                  data-ai-hint={image.imageHint}
+                />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 max-w-4xl mx-auto px-4">
           <h1 className="text-4xl md:text-6xl font-bold font-headline leading-tight tracking-wide">
