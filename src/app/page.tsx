@@ -56,7 +56,7 @@ export default function HomePage() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center text-center text-white">
+      <section className="relative h-[60vh] md:h-[80vh] w-full">
         <Carousel
           opts={{ loop: true }}
           plugins={[
@@ -65,34 +65,38 @@ export default function HomePage() {
               stopOnInteraction: false,
             }),
           ]}
-          className="absolute inset-0 w-full h-full"
+          className="w-full h-full"
         >
           <CarouselContent>
             {heroImages.map((image, index) => (
               <CarouselItem key={image.id}>
-                <Image
-                  src={image.imageUrl}
-                  alt={image.description}
-                  fill
-                  className="object-cover"
-                  priority={index === 0}
-                  data-ai-hint={image.imageHint}
-                />
+                <div className="relative h-full w-full">
+                  <Image
+                    src={image.imageUrl}
+                    alt={image.description}
+                    fill
+                    className="object-cover"
+                    priority={index === 0}
+                    data-ai-hint={image.imageHint}
+                  />
+                </div>
               </CarouselItem>
             ))}
           </CarouselContent>
         </Carousel>
         <div className="absolute inset-0 bg-black/50" />
-        <div className="relative z-10 max-w-4xl mx-auto px-4">
-          <h1 className="text-4xl md:text-6xl font-bold font-headline leading-tight tracking-wide">
-            Compassionate Care, Comfortable Living
-          </h1>
-          <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
-            Welcome to Obioma Care, where we provide a serene and dependable home for your loved ones.
-          </p>
-          <Button asChild size="lg" className="mt-8">
-            <Link href="/contact">Schedule a Visit <ArrowRight className="ml-2 h-5 w-5" /></Link>
-          </Button>
+        <div className="absolute inset-0 flex items-center justify-center text-center">
+            <div className="relative z-10 max-w-4xl mx-auto px-4 text-white">
+              <h1 className="text-4xl md:text-6xl font-bold font-headline leading-tight tracking-wide">
+                Compassionate Care, Comfortable Living
+              </h1>
+              <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
+                Welcome to Obioma Care, where we provide a serene and dependable home for your loved ones.
+              </p>
+              <Button asChild size="lg" className="mt-8">
+                <Link href="/contact">Schedule a Visit <ArrowRight className="ml-2 h-5 w-5" /></Link>
+              </Button>
+            </div>
         </div>
       </section>
 
