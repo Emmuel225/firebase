@@ -77,6 +77,96 @@
       "description": "A close-up of a smiling caregiver.",
       "imageUrl": "https://images.unsplash.com/photo-1720456485619-8ef428357cea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWlsaW5nJTIwY2FyZWdpdmVyfGVufDB8fHx8MTc2MjYwMjI1MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "smiling caregiver"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Seniors playing cards at a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691031257-09efdf77f392?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzZW5pb3JzJTIwcGxheWluZ3xlbnwwfHx8fDE3NjI2MDQxMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seniors playing"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A resident painting on a canvas.",
+      "imageUrl": "https://images.unsplash.com/photo-1751031388314-5f137edf7d31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZW5pb3IlMjBwYWludGluZ3xlbnwwfHx8fDE3NjI2MDQxMjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior painting"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Group of seniors participating in a light exercise class.",
+      "imageUrl": "https://images.unsplash.com/photo-1760331840426-027b269d0af2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzZW5pb3IlMjBleGVyY2lzZXxlbnwwfHx8fDE3NjI2MDQxMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior exercise"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A birthday celebration in the common room.",
+      "imageUrl": "https://images.unsplash.com/photo-1631857455684-a54a2f03665f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaXJ0aGRheSUyMHBhcnR5fGVufDB8fHx8MTc2MjUyMzgzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "birthday party"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Two residents enjoying a conversation on a sunny patio.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691462353-36b215702253?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZW5pb3JzJTIwdGFsa2luZ3xlbnwwfHx8fDE3NjI2MDQxMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seniors talking"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A chef presenting a beautifully prepared meal.",
+      "imageUrl": "https://images.unsplash.com/photo-1645932067745-c10b7fa2df6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGVmJTIwbWVhbHxlbnwwfHx8fDE3NjI2MDQxMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chef meal"
+    },
+    {
+      "id": "gallery-7",
+      "description": "A resident tending to plants in a small garden.",
+      "imageUrl": "https://images.unsplash.com/photo-1683316924890-6a8c5ab10d29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzZW5pb3IlMjBnYXJkZW5pbmd8ZW58MHx8fHwxNzYyNjA0MTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior gardening"
+    },
+    {
+      "id": "gallery-8",
+      "description": "A close-up of a resident's hands knitting.",
+      "imageUrl": "https://images.unsplash.com/photo-1707676428211-90b406ebaa01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYW5kcyUyMGtuaXR0aW5nfGVufDB8fHx8MTc2MjYwNDEyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hands knitting"
+    },
+    {
+      "id": "gallery-9",
+      "description": "A therapy dog visiting with residents.",
+      "imageUrl": "https://images.unsplash.com/photo-1681598684904-c9453addf333?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGVyYXB5JTIwZG9nfGVufDB8fHx8MTc2MjYwNDEyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "therapy dog"
+    },
+    {
+      "id": "gallery-10",
+      "description": "A musical performance for the residents.",
+      "imageUrl": "https://images.unsplash.com/photo-1619468153516-a3d994d014d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdXNpY2FsJTIwcGVyZm9ybWFuY2V8ZW58MHx8fHwxNzYyNjA0MTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "musical performance"
+    },
+    {
+      "id": "gallery-11",
+      "description": "A view of the building exterior on a sunny day.",
+      "imageUrl": "https://images.unsplash.com/photo-1462774603919-1d8087e62cad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidWlsZGluZyUyMGV4dGVyaW9yfGVufDB8fHx8MTc2MjUzNDE1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building exterior"
+    },
+    {
+      "id": "gallery-12",
+      "description": "A resident video-chatting with family.",
+      "imageUrl": "https://images.unsplash.com/photo-1586985564150-11ee04838034?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aWRlbyUyMGNoYXR8ZW58MHx8fHwxNzYyNjA0MTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "video chat"
+    },
+    {
+      "id": "gallery-13",
+      "description": "Residents laughing together in a book club.",
+      "imageUrl": "https://images.unsplash.com/photo-1460518451285-97b6aa326961?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxib29rJTIwY2x1YnxlbnwwfHx8fDE3NjI1MTM3ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book club"
+    },
+    {
+      "id": "gallery-14",
+      "description": "A staff member assisting a resident with a tablet.",
+      "imageUrl": "https://images.unsplash.com/photo-1640672927603-9eb502f674a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdGFmZiUyMGhlbHBpbmd8ZW58MHx8fHwxNzYyNjA0MTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "staff helping"
+    },
+    {
+      "id": "gallery-15",
+      "description": "Holiday decorations in the main lobby.",
+      "imageUrl": "https://images.unsplash.com/photo-1668778363960-4a6b7ece2ac9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob2xpZGF5JTIwZGVjb3JhdGlvbnN8ZW58MHx8fHwxNzYyNjA0MTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "holiday decorations"
     }
   ]
 }
