@@ -79,7 +79,7 @@ export default function HomePage() {
             {features.map((feature) => (
               <div key={feature.title} className="text-center">
                 <div className="flex justify-center mb-4">{feature.icon}</div>
-                <h3 className="text-2xl font-headline font-semibold text-gray-800">{feature.title}</h3>
+                <h3 className="text-2xl font-headline font-semibold text-foreground">{feature.title}</h3>
                 <p className="mt-2 text-muted-foreground">{feature.description}</p>
               </div>
             ))}
@@ -181,5 +181,3 @@ export default function HomePage() {
     </div>
   );
 }
-
-    
