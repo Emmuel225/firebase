@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, HeartHandshake, Home as HomeIcon, Users } from "lucide-react";
+import Autoplay from "embla-carousel-autoplay";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -57,17 +58,23 @@ export default function HomePage() {
       <section className="relative h-[60vh] md:h-[80vh] w-full flex items-center justify-center text-center text-white">
         <Carousel
           opts={{ loop: true }}
+          plugins={[
+            Autoplay({
+              delay: 5000,
+              stopOnInteraction: false,
+            }),
+          ]}
           className="absolute inset-0 w-full h-full"
         >
           <CarouselContent>
-            {heroImages.map((image) => (
+            {heroImages.map((image, index) => (
               <CarouselItem key={image.id}>
                 <Image
                   src={image.imageUrl}
                   alt={image.description}
                   fill
                   className="object-cover"
-                  priority={heroImages.indexOf(image) === 0}
+                  priority={index === 0}
                   data-ai-hint={image.imageHint}
                 />
               </CarouselItem>
