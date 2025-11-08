@@ -3,18 +3,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, HeartHandshake, Home as HomeIcon, Users } from "lucide-react";
-import Autoplay from "embla-carousel-autoplay";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { services } from "@/lib/data";
 
@@ -50,43 +42,24 @@ const testimonials = [
 ];
 
 export default function HomePage() {
-  const heroImages = PlaceHolderImages.filter(p => p.id.startsWith('gallery-')).slice(0, 5);
+  const heroImage = PlaceHolderImages.find(p => p.id === 'gallery-1');
   const ctaImage = PlaceHolderImages.find(p => p.id === 'cta-background');
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
       <section className="relative h-[60vh] md:h-[80vh] w-full">
-        <Carousel
-          opts={{ loop: true }}
-          plugins={[
-            Autoplay({
-              delay: 5000,
-              stopOnInteraction: false,
-            }),
-          ]}
-          className="w-full h-full"
-        >
-          <CarouselContent>
-            {heroImages.map((image, index) => (
-              <CarouselItem key={image.id}>
-                <div className="relative h-full w-full">
-                  <Image
-                    src={image.imageUrl}
-                    alt={image.description}
-                    fill
-                    className="object-cover"
-                    priority={index === 0}
-                    data-ai-hint={image.imageHint}
-                  />
-                  <div className="absolute inset-0 bg-black/50" />
-                </div>
-              </CarouselItem>
-            ))}
-          </CarouselContent>
-        </Carousel>
-        
-        <div className="absolute inset-0 flex items-center justify-center text-center">
+        {heroImage && (
+            <Image
+              src={heroImage.imageUrl}
+              alt={heroImage.description}
+              fill
+              className="object-cover"
+              priority
+              data-ai-hint={heroImage.imageHint}
+            />
+        )}
+        <div className="absolute inset-0 flex items-center justify-center text-center bg-black/50">
             <div className="relative z-10 max-w-4xl mx-auto px-4 text-white">
               <h1 className="text-4xl md:text-6xl font-bold font-headline leading-tight tracking-wide">
                 Compassionate Care, Comfortable Living
