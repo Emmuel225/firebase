@@ -15,7 +15,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export const metadata: Metadata = {
   title: 'Virtual Tour',
-  description: 'Take a virtual tour of Obioma care. Explore our beautiful lobby, private rooms, dining hall, and peaceful gardens from the comfort of your home.',
+  description: 'Take a virtual tour of Obioma Care. Explore our beautiful lobby, private rooms, dining hall, and peaceful gardens from the comfort of your home.',
 };
 
 export default function VirtualTourPage() {

@@ -31,7 +31,7 @@ const testimonials = [
   {
     name: "The Johnson Family",
     avatar: "J",
-    text: "Obioma care has been a blessing. Mom is thriving, happy, and so well cared for. The staff feel like family to us.",
+    text: "Obioma Care has been a blessing. Mom is thriving, happy, and so well cared for. The staff feel like family to us.",
   },
   {
     name: "Robert P.",
@@ -64,7 +64,7 @@ export default function HomePage() {
             Compassionate Care, Comfortable Living
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
-            Welcome to Obioma care, where we provide a serene and dependable home for your loved ones.
+            Welcome to Obioma Care, where we provide a serene and dependable home for your loved ones.
           </p>
           <Button asChild size="lg" className="mt-8">
             <Link href="/contact">Schedule a Visit <ArrowRight className="ml-2 h-5 w-5" /></Link>

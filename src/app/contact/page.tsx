@@ -4,15 +4,15 @@ import ContactForm from './contact-form';
 
 export const metadata: Metadata = {
   title: 'Contact Us',
-  description: 'Get in touch with Obioma care to schedule a tour, ask questions, or request more information. Find our address, phone number, and a convenient contact form.',
+  description: 'Get in touch with Obioma Care to schedule a tour, ask questions, or request more information. Find our address, phone number, and a convenient contact form.',
 };
 
 const contactDetails = [
   {
     icon: <MapPin className="h-6 w-6 text-primary" />,
     title: 'Our Address',
-    value: '123 Serenity Lane, Obioma care, MI 48302',
-    href: 'https://www.google.com/maps/search/?api=1&query=123+Serenity+Lane,+Obioma care,+MI+48302'
+    value: '123 Serenity Lane, Obioma Care, MI 48302',
+    href: 'https://www.google.com/maps/search/?api=1&query=123+Serenity+Lane,+Obioma+Care,+MI+48302'
   },
   {
     icon: <Phone className="h-6 w-6 text-primary" />,

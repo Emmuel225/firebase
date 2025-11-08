@@ -5,7 +5,7 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export const metadata: Metadata = {
   title: 'Gallery',
-  description: 'Explore a collection of moments from Obioma care. See our residents, activities, and the warm environment we cultivate.',
+  description: 'Explore a collection of moments from Obioma Care. See our residents, activities, and the warm environment we cultivate.',
 };
 
 export default function GalleryPage() {
@@ -17,7 +17,7 @@ export default function GalleryPage() {
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-5xl font-bold font-headline">Gallery</h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-secondary-foreground">
-            A glimpse into the life and community at Obioma care.
+            A glimpse into the life and community at Obioma Care.
           </p>
         </div>
       </section>

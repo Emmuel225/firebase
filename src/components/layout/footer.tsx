@@ -27,7 +27,7 @@ export default function Footer() {
               <Logo />
             </Link>
             <p className="max-w-md text-muted-foreground">
-              Obioma care is dedicated to providing a warm, safe, and engaging environment for seniors, offering personalized care that respects independence and enhances quality of life.
+              Obioma Care is dedicated to providing a warm, safe, and engaging environment for seniors, offering personalized care that respects independence and enhances quality of life.
             </p>
           </div>
 
@@ -51,7 +51,7 @@ export default function Footer() {
             <ul className="space-y-3 text-muted-foreground">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
-                <span>123 Serenity Lane, Obioma care, MI 48302</span>
+                <span>123 Serenity Lane, Obioma Care, MI 48302</span>
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
@@ -66,7 +66,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-border/50 flex flex-col md:flex-row items-center justify-between">
-          <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Obioma care. All Rights Reserved.</p>
+          <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Obioma Care. All Rights Reserved.</p>
           <div className="flex items-center gap-4 mt-4 md:mt-0">
             {socialLinks.map((social) => (
               <a key={social.name} href={social.href} className="text-muted-foreground hover:text-primary transition-colors">

@@ -6,13 +6,13 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about the mission, history, and values that make Obioma care a special place for residents and their families.',
+  description: 'Learn about the mission, history, and values that make Obioma Care a special place for residents and their families.',
 };
 
 const PageHeader = () => (
   <section className="bg-secondary py-16 md:py-20">
     <div className="container mx-auto px-4 text-center">
-      <h1 className="text-4xl md:text-5xl font-bold font-headline">About Obioma care</h1>
+      <h1 className="text-4xl md:text-5xl font-bold font-headline">About Obioma Care</h1>
       <p className="mt-4 max-w-2xl mx-auto text-lg text-secondary-foreground">
         Discover the heart and history behind our commitment to exceptional senior living.
       </p>
@@ -80,10 +80,10 @@ const HistorySection = () => {
               Our History
             </h2>
             <p className="text-lg text-muted-foreground mb-4">
-              Founded in 1998 by the Obioma care family, our home was built on the principle of providing care that we would want for our own parents. Starting from a single, beautifully restored historic house, we have grown into a modern community while retaining the intimate, family-oriented atmosphere that defined our beginnings.
+              Founded in 1998 by the Obioma Care family, our home was built on the principle of providing care that we would want for our own parents. Starting from a single, beautifully restored historic house, we have grown into a modern community while retaining the intimate, family-oriented atmosphere that defined our beginnings.
             </p>
             <p className="text-lg text-muted-foreground">
-              For over two decades, we have been a trusted part of the Obioma care community, evolving our services and facilities to meet the changing needs of seniors while holding fast to our founding values.
+              For over two decades, we have been a trusted part of the Obioma Care community, evolving our services and facilities to meet the changing needs of seniors while holding fast to our founding values.
             </p>
           </div>
         </div>

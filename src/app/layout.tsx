@@ -6,8 +6,8 @@ import Footer from "@/components/layout/footer";
 
 export const metadata: Metadata = {
   title: {
-    default: 'Obioma care',
-    template: '%s | Obioma care',
+    default: 'Obioma Care',
+    template: '%s | Obioma Care',
   },
   description: 'A serene and dependable home for your loved ones, offering personalized assisted living and memory care in a supportive community.',
 };
@@ -18,7 +18,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+    <html lang="en" className="scroll-smooth light" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="true" />
