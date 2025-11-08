@@ -11,14 +11,14 @@ const contactDetails = [
   {
     icon: <MapPin className="h-6 w-6 text-primary" />,
     title: 'Our Address',
-    value: '123 Serenity Lane, Obioma Care, MI 48302',
-    href: 'https://www.google.com/maps/search/?api=1&query=123+Serenity+Lane,+Obioma+Care,+MI+48302'
+    value: '26847 Grand River Avenue, Redford MI 48240',
+    href: 'https://www.google.com/maps/search/?api=1&query=26847+Grand+River+Avenue,+Redford+MI+48240'
   },
   {
     icon: <Phone className="h-6 w-6 text-primary" />,
     title: 'Phone Number',
-    value: '(248) 555-0123',
-    href: 'tel:248-555-0123'
+    value: '248-665-3966',
+    href: 'tel:248-665-3966'
   },
   {
     icon: <Mail className="h-6 w-6 text-primary" />,

@@ -51,11 +51,11 @@ export default function Footer() {
             <ul className="space-y-3 text-muted-foreground">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
-                <span>123 Serenity Lane, Obioma Care, MI 48302</span>
+                <span>26847 Grand River Avenue, Redford MI 48240</span>
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
-                <a href="tel:248-555-0123" className="hover:text-primary transition-colors">(248) 555-0123</a>
+                <a href="tel:248-665-3966" className="hover:text-primary transition-colors">248-665-3966</a>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="h-5 w-5 mt-1 text-primary flex-shrink-0" />
@@ -66,7 +66,10 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-border/50 flex flex-col md:flex-row items-center justify-between">
-          <p className="text-sm text-muted-foreground">&copy; {new Date().getFullYear()} Obioma Care. All Rights Reserved.</p>
+          <div className="text-sm text-muted-foreground text-center md:text-left">
+            <p>&copy; {new Date().getFullYear()} Obioma Care. All Rights Reserved.</p>
+            <p>Obioma Care is 501(c)(3) nonprofit organization.</p>
+          </div>
           <div className="flex items-center gap-4 mt-4 md:mt-0">
             {socialLinks.map((social) => (
               <a key={social.name} href={social.href} className="text-muted-foreground hover:text-primary transition-colors">
