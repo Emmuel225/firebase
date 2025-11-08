@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A happy senior couple sitting on a couch in a bright living room.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691031036-5b7b635e30b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYXBweSUyMHNlbmlvcnN8ZW58MHx8fHwxNzYyNTA2MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy seniors"
+    },
+    {
+      "id": "about-mission",
+      "description": "A caregiver gently holding the hand of a senior resident.",
+      "imageUrl": "https://images.unsplash.com/photo-1602152563796-29267eb24c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXJlZ2l2ZXIlMjBzZW5pb3J8ZW58MHx8fHwxNzYyNjAyMjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "caregiver senior"
+    },
+    {
+      "id": "about-history",
+      "description": "An old, classic-style house that represents the origin of the home.",
+      "imageUrl": "https://images.unsplash.com/photo-1692455151728-85b49a956d45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwaG91c2V8ZW58MHx8fHwxNzYyNjAyMjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage house"
+    },
+    {
+      "id": "about-team",
+      "description": "A diverse group of smiling healthcare staff.",
+      "imageUrl": "https://images.unsplash.com/photo-1762237798212-bcc000c00891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoZWFsdGhjYXJlJTIwdGVhbXxlbnwwfHx8fDE3NjI2MDIyNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthcare team"
+    },
+    {
+      "id": "service-assisted",
+      "description": "A senior person reading a book in a comfortable, well-lit room.",
+      "imageUrl": "https://images.unsplash.com/photo-1758691030771-9dadc2a828d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzZW5pb3IlMjByZWFkaW5nfGVufDB8fHx8MTc2MjYwMjI1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior reading"
+    },
+    {
+      "id": "service-memory",
+      "description": "Two people working on a jigsaw puzzle together at a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1494059980473-813e73ee784b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqaWdzYXclMjBwdXp6bGV8ZW58MHx8fHwxNzYyNTc4ODA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jigsaw puzzle"
+    },
+    {
+      "id": "service-respite",
+      "description": "A senior person relaxing in a peaceful garden chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1633383930782-a05d3249f125?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzZW5pb3IlMjBnYXJkZW58ZW58MHx8fHwxNzYyNjAyMjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior garden"
+    },
+    {
+      "id": "tour-lobby",
+      "description": "A welcoming and bright lobby area with comfortable seating.",
+      "imageUrl": "https://images.unsplash.com/photo-1749310726959-d8fccfef7ee4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBsb2JieXxlbnwwfHx8fDE3NjI1MDM1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern lobby"
+    },
+    {
+      "id": "tour-room",
+      "description": "A clean, private resident room with a bed and a window.",
+      "imageUrl": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiZWRyb29tJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYyNTIxNjE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bedroom interior"
+    },
+    {
+      "id": "tour-dining",
+      "description": "A spacious dining hall with multiple set tables.",
+      "imageUrl": "https://images.unsplash.com/photo-1707065635042-6b45ffcc3f36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaW5pbmclMjBoYWxsfGVufDB8fHx8MTc2MjYwMjI1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dining hall"
+    },
+    {
+      "id": "tour-garden",
+      "description": "A beautiful, well-maintained garden with walkways and benches.",
+      "imageUrl": "https://images.unsplash.com/photo-1571146696514-4abef1714e3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiZWF1dGlmdWwlMjBnYXJkZW58ZW58MHx8fHwxNzYyNTA3NzA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beautiful garden"
+    },
+    {
+      "id": "tour-common",
+      "description": "A common area where residents can socialize, with a TV and bookshelves.",
+      "imageUrl": "https://images.unsplash.com/photo-1759038086917-7dc476207c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsb3VuZ2UlMjBhcmVhfGVufDB8fHx8MTc2MjUzOTIyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lounge area"
+    },
+    {
+      "id": "cta-background",
+      "description": "A close-up of a smiling caregiver.",
+      "imageUrl": "https://images.unsplash.com/photo-1720456485619-8ef428357cea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWlsaW5nJTIwY2FyZWdpdmVyfGVufDB8fHx8MTc2MjYwMjI1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling caregiver"
+    }
+  ]
 }
