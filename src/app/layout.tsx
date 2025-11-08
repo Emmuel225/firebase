@@ -6,8 +6,8 @@ import Footer from "@/components/layout/footer";
 
 export const metadata: Metadata = {
   title: {
-    default: 'Bloomfield Comfort Home',
-    template: '%s | Bloomfield Comfort Home',
+    default: 'Obioma care',
+    template: '%s | Obioma care',
   },
   description: 'A serene and dependable home for your loved ones, offering personalized assisted living and memory care in a supportive community.',
 };
