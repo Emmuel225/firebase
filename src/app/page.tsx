@@ -194,7 +194,7 @@ export default function HomePage() {
             data-ai-hint={ctaImage.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-primary/80" />
+        <div className="absolute inset-0 bg-primary/80 backdrop-blur-sm" />
         <div className="container mx-auto px-4 text-center relative z-10">
           <h2 className="text-3xl md:text-4xl font-headline font-bold text-primary-foreground">
             Discover a Place of Comfort and Care
