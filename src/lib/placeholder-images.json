@@ -167,6 +167,66 @@
       "description": "Holiday decorations in the main lobby.",
       "imageUrl": "https://images.unsplash.com/photo-1668778363960-4a6b7ece2ac9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob2xpZGF5JTIwZGVjb3JhdGlvbnN8ZW58MHx8fHwxNzYyNjA0MTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "holiday decorations"
+    },
+    {
+      "id": "gallery-16",
+      "description": "Two senior women laughing on a park bench.",
+      "imageUrl": "https://images.unsplash.com/photo-1761957353936-bd5182686fcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzZW5pb3JzJTIwbGF1Z2hpbmd8ZW58MHx8fHwxNzYyNjA1NzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "seniors laughing"
+    },
+    {
+      "id": "gallery-17",
+      "description": "A senior man fishing by a lake.",
+      "imageUrl": "https://images.unsplash.com/photo-1692261377009-ae08305f0cf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZW5pb3IlMjBmaXNoaW5nfGVufDB8fHx8MTc2MjYwNTc0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior fishing"
+    },
+    {
+      "id": "gallery-18",
+      "description": "Residents gathered for a movie night.",
+      "imageUrl": "https://images.unsplash.com/photo-1527979809431-ea3d5c0c01c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb3ZpZSUyMG5pZ2h0fGVufDB8fHx8MTc2MjYwNTc0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "movie night"
+    },
+    {
+      "id": "gallery-19",
+      "description": "A close-up of a resident's hands doing a crossword puzzle.",
+      "imageUrl": "https://images.unsplash.com/photo-1731320965510-0c48cf81bd56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjcm9zc3dvcmQlMjBwdXp6bGV8ZW58MHx8fHwxNzYyNjA1NzQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crossword puzzle"
+    },
+    {
+      "id": "gallery-20",
+      "description": "A group of seniors doing yoga on mats.",
+      "imageUrl": "https://images.unsplash.com/photo-1652347141247-5788de175766?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzZW5pb3IlMjB5b2dhfGVufDB8fHx8MTc2MjYwNTc0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior yoga"
+    },
+    {
+      "id": "gallery-21",
+      "description": "A chef preparing fresh vegetables in the kitchen.",
+      "imageUrl": "https://images.unsplash.com/photo-1761599385686-02d557101f0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaGVmJTIwcHJlcGFyaW5nfGVufDB8fHx8MTc2MjYwNTc0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chef preparing"
+    },
+    {
+      "id": "gallery-22",
+      "description": "A resident smiling while on a video call with family.",
+      "imageUrl": "https://images.unsplash.com/photo-1585974738771-84483dd9f89f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx2aWRlbyUyMGNhbGx8ZW58MHx8fHwxNzYyNTU2MzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "video call"
+    },
+    {
+      "id": "gallery-23",
+      "description": "Two residents playing a game of chess.",
+      "imageUrl": "https://images.unsplash.com/photo-1528819622765-d6bcf132f793?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGVzcyUyMGdhbWV8ZW58MHx8fHwxNzYyNTg4MTU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chess game"
+    },
+    {
+      "id": "gallery-24",
+      "description": "A quiet library and reading nook with comfortable chairs.",
+      "imageUrl": "https://images.unsplash.com/photo-1761207299610-12a4d8735be0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsaWJyYXJ5JTIwbm9va3xlbnwwfHx8fDE3NjI2MDU3NDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library nook"
+    },
+    {
+      "id": "gallery-25",
+      "description": "Residents enjoying an ice cream social in the courtyard.",
+      "imageUrl": "https://images.unsplash.com/photo-1576506295286-5cda18df43e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aWNlJTIwY3JlYW18ZW58MHx8fHwxNzYyNTgyNDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ice cream"
     }
   ]
 }
