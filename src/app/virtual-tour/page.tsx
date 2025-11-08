@@ -56,7 +56,7 @@ export default function VirtualTourPage() {
                             data-ai-hint={imageData.imageHint}
                           />
                          </div>
-                         <div className="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/60 to-transparent backdrop-blur-sm">
+                         <div className="absolute bottom-0 left-0 w-full p-4 bg-gradient-to-t from-black/60 to-transparent">
                             <h3 className="text-xl md:text-2xl font-bold text-white font-headline">{tourImage.title}</h3>
                          </div>
                       </CardContent>
