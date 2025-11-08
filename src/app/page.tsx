@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, HeartHandshake, Home, Users } from "lucide-react";
+import { ArrowRight, HeartHandshake, Home as HomeIcon, Users } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -10,7 +10,7 @@ import { services } from "@/lib/data";
 
 const features = [
   {
-    icon: <Home className="h-10 w-10 text-primary" />,
+    icon: <HomeIcon className="h-10 w-10 text-primary" />,
     title: "A Place to Call Home",
     description: "Our residents enjoy a safe, comfortable, and welcoming environment designed to feel just like home.",
   },
@@ -39,7 +39,7 @@ const testimonials = [
   },
 ];
 
-export default function Home() {
+export default function HomePage() {
   const heroImage = placeholderImages.find(p => p.id === 'hero');
   const ctaImage = placeholderImages.find(p => p.id === 'cta-background');
 
